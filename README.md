@@ -2,18 +2,20 @@
 
 A scroll story about every NS train disruption of 2025: why, how long, when and where.
 
+**Live:** https://janedataworks.github.io/ns-disruptions-2025/
+
 ```sh
 npm install
 npm run dev     # local server
-npm test        # line fit + the numbers quoted in the story
+npm test        # beeswarm + the numbers quoted in the story
 npm run build   # static site in dist/
 ```
 
 ## How it works
 
-- **D3** (`d3-scale`, `d3-shape`) does the maths only: scales, arcs, ribbons.
+- **D3** (`d3-scale`) does the maths only: scales; the beeswarm lives in [`src/math.js`](src/math.js).
 - **React** draws the SVG.
-- **Motion** animates. [`useTween`](src/useTween.js) glides the *data values*, not the pixels, and re-renders on every frame. Totals, percentages and the fitted line are recomputed from those same values, so the text and the chart always agree.
+- **Motion** animates. [`useTween`](src/useTween.js) glides the *data values*, not the pixels, and re-renders on every frame. Totals and percentages are recomputed from those same values, so the text and the chart always agree.
 
 | Path | Contents |
 | --- | --- |

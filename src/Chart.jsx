@@ -1,17 +1,21 @@
-/** Shared stage: title, live readout, then the SVG. */
-export default function Chart({ title, sub, value, caption, height = 470, children }) {
+import { H, W } from './data.js'
+
+/** Shared stage: section tag with live readout, headline, then the SVG. */
+export default function Chart({ tag, kicker, title, sub, value, caption, children }) {
   return (
     <figure className="chart">
-      <figcaption>
-        <div>
-          <h2>{title}</h2>
-          <p>{sub}</p>
-        </div>
-        <p className="readout">
+      <div className="hud">
+        <span className="mono accent">{tag}</span>
+        <span className="readout">
           <strong>{value}</strong> {caption}
-        </p>
+        </span>
+      </div>
+      <figcaption>
+        <p className="mono accent">{kicker}</p>
+        <h3>{title}</h3>
+        <p className="sub">{sub}</p>
       </figcaption>
-      <svg viewBox={`0 0 760 ${height}`} role="img" aria-label={`${title}. ${sub}`}>
+      <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMinYMid" role="img" aria-label={`${title}. ${sub}`}>
         {children}
       </svg>
     </figure>

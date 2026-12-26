@@ -1,19 +1,18 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import { fitLine, mix, sum } from './math.js'
+import { sum, swarm } from './math.js'
 
 const data = JSON.parse(readFileSync(new URL('./story-data.json', import.meta.url)))
 const { groups, halfHours, stations } = data
 const pct = (a, b) => Math.round((a / b) * 100)
 
-test('fitLine recovers a known line and refits halfway between two datasets', () => {
-  const a = [0, 1, 2]
-  const b = [4, 3, 2]
-  const fit = (ys) => fitLine(ys.map((y, x) => [x, y]))
-  assert.equal(fit(a).slope, 1)
-  assert.equal(fit(b).at(3), 1)
-  assert.equal(fit(mix(a, b, 0.5)).slope, 0)
+test('swarm never overlaps dots', () => {
+  const xs = [5, 5, 5, 6, 20, 5.5, 7]
+  const ys = swarm(xs, 4)
+  xs.forEach((x, i) =>
+    xs.slice(0, i).forEach((x2, j) => assert.ok(Math.hypot(x - x2, ys[i] - ys[j]) >= 4 - 1e-6)),
+  )
 })
 
 test('numbers quoted in the story match the data', () => {

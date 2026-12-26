@@ -1,7 +1,7 @@
 export const causes = [
   {
     title: 'Eight reasons a train stops',
-    body: 'Every disruption in 2025 with a determined cause belongs to one of these eight groups. Each keeps its colour for the rest of this story.',
+    body: 'Every disruption in 2025 with a determined cause belongs to one of these eight groups.',
   },
   {
     title: 'Now line them up',
@@ -20,7 +20,7 @@ export const causes = [
 export const durations = [
   {
     title: 'Two very different shapes',
-    body: 'Rolling Stock and Infrastructure crowd the first hour. Staff and Logistical stretch furthest right, deep into the 8-hour-plus lane.',
+    body: 'Rolling Stock and External crowd the first hour. Staff and Logistical stretch furthest right, deep past the 8-hour line.',
   },
   {
     title: 'Rolling Stock: a tight clump',
@@ -28,23 +28,16 @@ export const durations = [
   },
   {
     title: 'Staff: barely a clump at all',
-    body: <>Thin, scattered, and stacked against the 8-hour wall. <strong>88% run past four hours.</strong> The median hides this; the dots don’t.</>,
+    body: <>Thin, scattered, and stacked up past the 8-hour line. <strong>88% run past four hours.</strong> The median hides this; the dots don’t.</>,
   },
-]
-
-// Copy adapted from charts 01 and 02 of the original notebook.
-export const impact = [
   {
+    // Copy adapted from charts 01 and 02 of the original notebook.
     title: 'Frequent isn’t the same as severe',
-    body: <>Rolling Stock: 2,951 incidents, but a median of <strong>only 29 minutes</strong>. Staff: 201 incidents all year, but a median of <strong>12.4 hours each</strong>.</>,
-  },
-  {
-    title: 'Count the hours instead',
-    body: <>Frequency × duration flips the ranking. Infrastructure takes the lead with fewer events but slower fixes — and Staff jumps to <strong>third on only 201 events</strong>.</>,
+    body: <>Rolling Stock struck <strong>2,951 times</strong>, with a median of only 29 minutes. Staff struck just <strong>201 times</strong>, with a median of 12.4 hours. Add up the hours and the ranking flips: Infrastructure takes the lead, and Staff jumps to <strong>third</strong>.</>,
   },
 ]
 
-export const clock = [
+export const hours = [
   {
     title: 'The day has a shape',
     body: 'Nights are almost silent. From 05:00 the count climbs steeply, then holds a long plateau until it fades after 21:00.',
@@ -74,14 +67,14 @@ export const network = [
   },
 ]
 
-export const subCauses = [
+export const topCauses = [
   {
     title: 'Every known disruption, traced to its root',
-    body: <>All <strong>6,370</strong> disruptions with a determined cause flow through here — down to the exact words NS recorded.</>,
+    body: <>All <strong>6,370</strong> disruptions with a determined cause are in these grids — down to the exact words NS recorded.</>,
   },
   {
     title: 'Rolling Stock is one problem',
-    body: <><strong>2,424 of 2,951</strong> — 82% — flow into a single ribbon: <em>broken down train</em>. Not a mix of faults. One fault, 2,424 times.</>,
+    body: <><strong>2,424 of 2,951</strong> — 82% — share a single cause: <em>broken down train</em>. Not a mix of faults. One fault, 2,424 times.</>,
   },
   {
     title: 'And it isn’t the only one',
