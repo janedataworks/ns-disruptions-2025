@@ -24,7 +24,7 @@ a:hover { color: var(--accent); }
 .progress { position: fixed; inset: 0 0 auto; height: 3px; background: var(--accent); transform-origin: left; z-index: 3; }
 
 /* Every block shares this left edge and width */
-.topbar, .hero, .chapter, .colophon, .split { max-width: 1360px; margin: 0 auto; padding-inline: 32px; }
+.topbar, .hero, .chapter, .split { max-width: 1360px; margin: 0 auto; padding-inline: 32px; }
 
 .topbar { display: flex; justify-content: space-between; padding-block: 18px 14px; }
 .topbar nav { display: flex; gap: 24px; font-weight: 500; color: var(--muted); }
@@ -35,7 +35,7 @@ a:hover { color: var(--accent); }
 h1 { max-width: 17ch; margin-top: 18px; font-size: clamp(3.4rem, 8.4vw, 7.2rem); line-height: 0.94; letter-spacing: -0.025em; }
 h1 em { color: var(--accent); }
 .clock { width: clamp(180px, 21vw, 290px); }
-.hero-grid, .chapter, .colophon { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 48px; }
+.hero-grid, .chapter { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 48px; }
 .hero-grid { border-top: 2px solid var(--ink); padding-top: 22px; }
 .byline { font: 500 11.5px/1.7 var(--mono); color: var(--muted); }
 .byline strong { display: block; font: 600 13px/1.6 var(--sans); color: var(--ink); }
@@ -83,17 +83,14 @@ h1 em { color: var(--accent); }
 .band { fill: #00308212; }
 .land { fill: #eceae4; }
 
-.colophon { border-top: 1px solid var(--rule); padding-block: 28px 60px; font: 400 13px/1.6 var(--sans); color: var(--muted); }
-.colophon div { max-width: 80ch; }
-.colophon p + p { margin-top: 12px; }
 
 @media (max-width: 980px) {
-  .topbar, .hero, .chapter, .colophon, .split { padding-inline: 16px; }
+  .topbar, .hero, .chapter, .split { padding-inline: 16px; }
   .topbar nav { display: none; }
   .hero-top { gap: 12px; }
   h1 { font-size: clamp(2.7rem, 12vw, 5rem); }
   .clock { width: 84px; align-self: end; }
-  .hero-grid, .chapter, .colophon { grid-template-columns: 1fr; gap: 18px; }
+  .hero-grid, .chapter { grid-template-columns: 1fr; gap: 18px; }
   .lede, .chapter p:not(.mono) { font-size: 1.12rem; }
   .split { display: block; }
   .stage { height: auto; padding-block: 10px; background: var(--paper); z-index: 2; border-bottom: 1px solid var(--ink); }
