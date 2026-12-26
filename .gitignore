@@ -25,3 +25,6 @@ dist-ssr
 
 # original charts, notebook and scrolly page, kept locally
 _legacy
+
+# source workbook, kept locally
+*.xlsx

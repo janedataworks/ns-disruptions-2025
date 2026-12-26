@@ -48,7 +48,7 @@ export default function Network({ step }) {
   return (
     <Chart
       tag="IV · Where"
-      kicker="Stations with 40+ disruptions"
+      kicker="Dutch stations with 40+ disruptions"
       title="Half the disruptions, one corner of the country"
       sub="Disruptions involving each station in 2025. On the map, blue dots are in the Randstad, grey dots outside it."
       value={fmt(sum(focus))}

@@ -55,7 +55,7 @@ export const hours = [
 export const network = [
   {
     title: 'The whole network, one year',
-    body: 'Every station with 40+ disruptions, plotted where it actually stands. Bubble size = how often that station was involved. Overlap is the point: the busiest corridor is a solid mass.',
+    body: 'Every Dutch station with 40+ disruptions, plotted where it actually stands. Bubble size = how often that station was involved. Overlap is the point: the busiest corridor is a solid mass.',
   },
   {
     title: 'It clusters in the Randstad',
