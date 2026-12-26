@@ -11,6 +11,12 @@ npm test        # beeswarm + the numbers quoted in the story
 npm run build   # static site in dist/
 ```
 
+## Architecture
+
+![Architecture: open data is cleaned in Excel, analysed in Python and saved as story-data.json. A React app turns it into five scroll-driven scenes, and GitHub Actions tests, builds and publishes them to GitHub Pages.](docs/architecture.svg)
+
+Data preparation happens once, offline. This repo holds its result, `src/story-data.json`, and everything after it.
+
 ## How it works
 
 - **D3** (`d3-scale`) does the maths only: scales; the beeswarm lives in [`src/math.js`](src/math.js).
